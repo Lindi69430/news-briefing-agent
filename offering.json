@@ -1,0 +1,22 @@
+{
+  "name": "news_briefing",
+  "description": "AI-powered daily news briefings on any topic. Get concise, LLM-generated news summaries from BBC, Reuters, NPR, and more. Topics: tech, business, crypto, AI, world news, science. Perfect for professionals, traders, and AI agents who need quick news digests.",
+  "jobFee": 3,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "type": "string",
+        "enum": ["all", "tech", "business", "crypto", "ai", "world", "science"],
+        "description": "News topic to summarize"
+      },
+      "format": {
+        "type": "string",
+        "enum": ["brief", "detailed"],
+        "description": "Brief (5 stories) or detailed (10 stories)"
+      }
+    }
+  }
+}
